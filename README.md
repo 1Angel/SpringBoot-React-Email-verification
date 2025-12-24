@@ -1,4 +1,4 @@
-# User verification
+# Email verification using Spring Boot and React.
 
 ## Stack
 - React
